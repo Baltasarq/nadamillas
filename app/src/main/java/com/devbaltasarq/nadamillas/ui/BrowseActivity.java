@@ -3,6 +3,7 @@
 
 package com.devbaltasarq.nadamillas.ui;
 
+import android.graphics.Color;
 import android.os.Bundle;
 
 import com.applandeo.materialcalendarview.listeners.OnCalendarPageChangeListener;
@@ -77,7 +78,7 @@ public class BrowseActivity extends BaseActivity {
         }
 
         this.cvCalendar.setFirstDayOfWeek( firstDayOfWeek );
-        this.cvCalendar.setHeaderColor( R.color.design_default_color_primary );
+        this.cvCalendar.setHeaderColor( android.R.color.black );
 
         // Min and max date
         MIN.add( Calendar.MONTH, -DELTA_MONTH );
