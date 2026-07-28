@@ -35,7 +35,7 @@ public class BarChart extends Drawable {
             YellowedGreen(0xff9acd32),
             Gray(0xff808080);
 
-            private Colors(int c) {
+            Colors(int c) {
                 this.code = c;
             }
 
@@ -46,7 +46,7 @@ public class BarChart extends Drawable {
             }
 
             private final int code;
-    };
+    }
 
     /** Represents a single point in the graph. */
     public static class Point {
@@ -297,7 +297,7 @@ public class BarChart extends Drawable {
         this.legendBounds.top += CHART_PADDING;
         this.legendBounds.right -= LEGEND_PADDING;
         this.legendBounds.bottom -= LEGEND_PADDING;
-        this.legendBounds.left = ( (int) ( this.getBounds().width() * .75 ) ) + LEGEND_PADDING;
+        this.legendBounds.left = LEGEND_PADDING;
 
         // Draw the graph's axis
         this.paint.setStrokeWidth( 6 );
@@ -538,7 +538,6 @@ public class BarChart extends Drawable {
         for(SeriesInfo colorTag: this.series) {
             String tag = colorTag.getTag();
             final double TEXT_WIDTH = this.paint.measureText( tag );
-
 
             if ( TEXT_WIDTH > this.legendBounds.width() ) {
                 final int LENGTH = Math.max( 0, Math.min( MAX_LENGTH, tag.length() ) );
