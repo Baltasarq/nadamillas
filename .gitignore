@@ -1,22 +1,16 @@
+# Executables
 build/
 release/
 debug/
 *.jar
+*.apk
+*.aab
 
+# Android Trash
 *.iml
 .gradle/
 /local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-/.idea/misc.xml
-/.idea/compiler.xml
-.DS_Store
-/captures
-.externalNativeBuild
-
-.idea/
-
+/.idea
+.project
+.settings
+app/.classpath
