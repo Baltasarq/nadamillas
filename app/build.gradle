@@ -6,11 +6,11 @@ android {
         applicationId = "com.devbaltasarq.nadamillas"
         minSdk 26
         targetSdk = 36
-        versionCode = 38
-        versionName = '1.4.0'
+        versionCode = 39
+        versionName = '1.4.1'
         testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
         vectorDrawables.useSupportLibrary = true
-        versionNameSuffix = '.20260404'
+        versionNameSuffix = '.20260711'
     }
     buildTypes {
         release {
@@ -31,7 +31,7 @@ android {
 dependencies {
     implementation(fileTree(dir: 'libs', include: ['*.jar']))
     implementation('androidx.appcompat:appcompat:1.7.1')
-    implementation('com.google.android.material:material:1.13.0')
+    implementation('com.google.android.material:material:1.14.0')
     implementation('androidx.constraintlayout:constraintlayout:2.2.1')
     implementation('androidx.vectordrawable:vectordrawable:1.2.0')
     implementation('com.applandeo:material-calendar-view:1.9.2')
