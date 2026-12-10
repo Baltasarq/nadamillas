@@ -78,7 +78,7 @@ public class BrowseActivity extends BaseActivity {
         }
 
         this.cvCalendar.setFirstDayOfWeek( firstDayOfWeek );
-        this.cvCalendar.setHeaderColor( android.R.color.black );
+        this.cvCalendar.setHeaderColor( android.R.color.darker_gray );
 
         // Min and max date
         MIN.add( Calendar.MONTH, -DELTA_MONTH );
