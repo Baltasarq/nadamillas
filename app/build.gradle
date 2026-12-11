@@ -6,11 +6,11 @@ android {
     defaultConfig {
         minSdk 26
         targetSdk 37
-        versionCode = 40
-        versionName = '1.4.1'
+        versionCode = 41
+        versionName = '1.4.2'
         testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
         vectorDrawables.useSupportLibrary = true
-        versionNameSuffix = '.20261210'
+        versionNameSuffix = '.20261211'
     }
     dependenciesInfo {
         // Disables dependency metadata when building APKs (for IzzyOnDroid/F-Droid)
@@ -20,8 +20,10 @@ android {
     }
     buildTypes {
         release {
-            shrinkResources = true
-            minifyEnabled = true
+            // Enables optimization, disables obfuscation (for IzzyOnDroid, issue #19)
+            optimization {
+                enable = true
+            }
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
