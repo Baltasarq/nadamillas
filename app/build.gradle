@@ -10,7 +10,7 @@ android {
         versionName = '1.4.2'
         testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
         vectorDrawables.useSupportLibrary = true
-        versionNameSuffix = '.20261214'
+        versionNameSuffix = '.20261214b'
     }
     dependenciesInfo {
         // Disables dependency metadata when building APKs (for IzzyOnDroid/F-Droid)
