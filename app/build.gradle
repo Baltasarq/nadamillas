@@ -6,11 +6,11 @@ android {
     defaultConfig {
         minSdk 26
         targetSdk 37
-        versionCode = 41
+        versionCode = 42
         versionName = '1.4.2'
         testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
         vectorDrawables.useSupportLibrary = true
-        versionNameSuffix = '.20261211'
+        versionNameSuffix = '.20261214'
     }
     dependenciesInfo {
         // Disables dependency metadata when building APKs (for IzzyOnDroid/F-Droid)
