@@ -6,11 +6,13 @@ debug/
 *.apk
 *.aab
 
-# Android Trash
+# Jetbrains trash
+.idea
+.project
+.settings
+
+# Android trash
 *.iml
 .gradle/
 /local.properties
-/.idea
-.project
-.settings
 app/.classpath
