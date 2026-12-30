@@ -3,7 +3,7 @@
 
 package com.devbaltasarq.nadamillas.ui;
 
-import android.graphics.Color;
+
 import android.os.Bundle;
 
 import com.applandeo.materialcalendarview.listeners.OnCalendarPageChangeListener;
@@ -11,6 +11,7 @@ import com.devbaltasarq.nadamillas.core.settings.FirstDayOfWeek;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import androidx.appcompat.widget.Toolbar;
 import androidx.core.content.ContextCompat;
+import androidx.core.view.WindowCompat;
 
 import android.widget.FrameLayout;
 import android.widget.ImageButton;
@@ -44,6 +45,7 @@ public class BrowseActivity extends BaseActivity {
         this.setContentView( R.layout.activity_browse );
         final Toolbar TOOLBAR = this.findViewById( R.id.toolbar );
         this.setSupportActionBar( TOOLBAR );
+        WindowCompat.enableEdgeToEdge( this.getWindow() );
 
         final ImageButton BT_SCRSHOT = this.findViewById( R.id.btTakeScrshotForBrowse );
         final ImageButton BT_BACK = this.findViewById( R.id.btCloseBrowse );

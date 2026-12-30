@@ -13,6 +13,8 @@ import android.widget.EditText;
 import android.widget.ImageButton;
 import android.widget.TextView;
 
+import androidx.core.view.WindowCompat;
+
 import com.devbaltasarq.nadamillas.R;
 import com.devbaltasarq.nadamillas.core.session.Distance;
 import com.devbaltasarq.nadamillas.core.session.Date;
@@ -32,6 +34,7 @@ public class EditYearInfoActivity extends BaseActivity {
     {
         super.onCreate( savedInstanceState );
         this.setContentView( R.layout.activity_edit_year_info );
+        WindowCompat.enableEdgeToEdge( this.getWindow() );
 
         final TextView LBL_TITLE = this.findViewById( R.id.lblTitle );
         final TextView LBL_YEAR = this.findViewById( R.id.lblYearToEdit );

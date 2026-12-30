@@ -17,6 +17,7 @@ import android.net.Uri;
 import android.os.Bundle;
 import androidx.appcompat.widget.Toolbar;
 import androidx.activity.OnBackPressedCallback;
+import androidx.core.view.WindowCompat;
 
 import android.util.Log;
 import android.view.LayoutInflater;
@@ -59,6 +60,7 @@ public class SettingsActivity extends BaseActivity {
 
         final Toolbar TOOL_BAR = findViewById( R.id.toolbar );
         this.setSupportActionBar( TOOL_BAR );
+        WindowCompat.enableEdgeToEdge( this.getWindow() );
 
         final Spinner CB_UNITS = this.findViewById( R.id.cbUnits );
         final Spinner CB_YEARS = this.findViewById( R.id.cbYears );

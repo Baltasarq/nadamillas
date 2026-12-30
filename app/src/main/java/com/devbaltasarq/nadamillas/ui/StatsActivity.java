@@ -12,6 +12,8 @@ import android.os.Bundle;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.widget.Toolbar;
+import androidx.core.view.WindowCompat;
+
 import android.util.Log;
 import android.view.MotionEvent;
 import android.view.ScaleGestureDetector;
@@ -81,6 +83,7 @@ public class StatsActivity extends BaseActivity {
 
         final Toolbar TOOL_BAR = this.findViewById( R.id.toolbar );
         this.setSupportActionBar( TOOL_BAR );
+        WindowCompat.enableEdgeToEdge( this.getWindow() );
 
         final Spinner CB_YEARS = this.findViewById( R.id.cbGraphYear );
         final Spinner CB_MONTHS = this.findViewById( R.id.cbGraphMonth );

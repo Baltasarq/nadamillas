@@ -8,6 +8,7 @@ import android.os.Bundle;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 
 import androidx.appcompat.widget.Toolbar;
+import androidx.core.view.WindowCompat;
 
 import android.view.Menu;
 import android.view.MenuItem;
@@ -31,6 +32,7 @@ public class HistoryActivity extends BaseActivity {
 
         final Toolbar TOOL_BAR = this.findViewById( R.id.toolbar );
         this.setSupportActionBar( TOOL_BAR );
+        WindowCompat.enableEdgeToEdge( this.getWindow() );
 
         final FloatingActionButton FB_NEW = this.findViewById( R.id.fbNew );
         final ImageButton BT_BACK = this.findViewById( R.id.btCloseHistory );

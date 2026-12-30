@@ -14,6 +14,7 @@ import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.core.view.GravityCompat;
+import androidx.core.view.WindowCompat;
 import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.appcompat.app.ActionBarDrawerToggle;
 import androidx.appcompat.widget.Toolbar;
@@ -50,6 +51,7 @@ public class MainActivity extends BaseActivity
         this.setContentView( R.layout.activity_main );
         final Toolbar TOOL_BAR = this.findViewById( R.id.toolbar );
         this.setSupportActionBar( TOOL_BAR );
+        WindowCompat.enableEdgeToEdge( this.getWindow() );
 
         final ImageButton BT_SCRSHOT = this.findViewById( R.id.btTakeScrshotForSummary );
         final FloatingActionButton FB_NEW = this.findViewById( R.id.fbNew );

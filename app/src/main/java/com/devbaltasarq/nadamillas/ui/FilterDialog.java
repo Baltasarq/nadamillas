@@ -11,6 +11,7 @@ import android.widget.Button;
 import android.widget.Spinner;
 
 import androidx.appcompat.app.AlertDialog;
+import androidx.core.view.WindowCompat;
 
 import com.devbaltasarq.nadamillas.R;
 import com.devbaltasarq.nadamillas.core.storage.FilterSessions;
@@ -28,9 +29,9 @@ public class FilterDialog extends AlertDialog {
     public void onCreate(Bundle savedInstance)
     {
         super.onCreate( savedInstance );
-
         this.setTitle( R.string.label_filter );
         this.setContentView( R.layout.dlg_prefs );
+        WindowCompat.enableEdgeToEdge( this.getWindow() );
 
         final Spinner SP_FIELD = this.findViewById( R.id.spField );
         final Spinner SP_OPERATOR = this.findViewById( R.id.spOperator );

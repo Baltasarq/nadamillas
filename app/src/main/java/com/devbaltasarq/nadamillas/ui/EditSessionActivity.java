@@ -15,6 +15,8 @@ import com.devbaltasarq.nadamillas.core.session.Temperature;
 import com.devbaltasarq.nadamillas.core.settings.PoolLength;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import androidx.appcompat.widget.Toolbar;
+import androidx.core.view.WindowCompat;
+
 import android.text.Editable;
 import android.text.TextWatcher;
 import android.util.Log;
@@ -51,6 +53,7 @@ public class EditSessionActivity extends BaseActivity {
         this.setContentView( R.layout.activity_edit_session);
         final Toolbar toolbar = findViewById( R.id.toolbar );
         this.setSupportActionBar( toolbar );
+        WindowCompat.enableEdgeToEdge( this.getWindow() );
 
         // Pick up session date and other info
         final Bundle DATA = this.getIntent().getExtras();

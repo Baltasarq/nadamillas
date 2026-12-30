@@ -5,6 +5,7 @@
     android:layout_height="match_parent">
 
     <LinearLayout
+        android:baselineAligned="false"
         android:layout_margin="10dp"
         android:orientation="horizontal"
         android:layout_width="match_parent"
@@ -67,6 +68,7 @@
                 android:layout_margin="5dp" />
         </LinearLayout>
     </LinearLayout>
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
