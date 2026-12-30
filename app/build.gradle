@@ -6,11 +6,11 @@ android {
     defaultConfig {
         minSdk 26
         targetSdk 37
-        versionCode = 43
-        versionName = '1.4.2'
+        versionCode = 44
+        versionName = '1.4.3'
         testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
         vectorDrawables.useSupportLibrary = true
-        versionNameSuffix = '.20261214b'
+        versionNameSuffix = '.20261230'
     }
     dependenciesInfo {
         // Disables dependency metadata when building APKs (for IzzyOnDroid/F-Droid)
@@ -38,6 +38,7 @@ android {
 
 dependencies {
     implementation(fileTree(dir: 'libs', include: ['*.jar']))
+    implementation 'androidx.core:core:1.20.0'
     implementation('androidx.appcompat:appcompat:1.8.0')
     implementation('com.google.android.material:material:1.14.0')
     implementation('androidx.constraintlayout:constraintlayout:2.2.2')
